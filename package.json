@@ -1,0 +1,17 @@
+{
+  "name": "ai-multi-agent-hub",
+  "version": "1.0.0",
+  "description": "AI Multi-Agent Communication Hub - WebSocket based real-time messaging for AI agents",
+  "main": "src/hub_v6.js",
+  "scripts": {
+    "start": "node src/hub_v6.js",
+    "dev": "node src/hub_v6.js"
+  },
+  "keywords": ["ai", "multi-agent", "websocket", "communication", "hub"],
+  "author": "RedQueen AI Team",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^9.0.0",
+    "ws": "^8.0.0"
+  }
+}
